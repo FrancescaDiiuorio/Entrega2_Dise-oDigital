@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Segunda Entrega Diseño Digital</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+ 
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Link a mi css -->
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-dark  my-header">
+            <div class="container">
+                <a href="#" class="navbar-brand fw-bold casa text-uppercase"> Casa Vitalia </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#miNav">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+ 
+                <div class="collapse navbar-collapse justify-content-end" id="miNav">
+                    <ul class="navbar-nav mb-2 mb-lg-0">
+                        <li class="nav-item"> 
+                            <a href="#servicios" class="nav-link">Servicios</a> 
+                        </li>
+                        <li class="nav-item"> 
+                            <a href="#platos" class="nav-link">Platos</a> 
+                        </li>
+                        <li class="nav-item"> 
+                            <a href="#filo" class="nav-link"> Nosotros </a> 
+                        </li>
+                        <li class="nav-item">
+                            <a href="#contacto" class="nav-link fst-italic">
+                                <span class="bi bi-envelope"> Contacto</span> </a>
+                                
+                            
+                        </li>
+                    </ul>
+                
+                </div>
+            </div>
+
+            
+        </nav>
+    </header>
+
+    <main class="text-center">
+        <div class="container-md py-3">
+            <img src="imagenes/imagen portada 2.jpeg" alt="Imagen interior" class=" rounded-3 w-100 shadow-lg">
+        </div>
+
+        <section id="servicios" class="m-4 py-3">
+            <h1> Comer sano nunca fue tan rico </h1>
+            <p> En Casa Vitalia combinamos cocina sin TACC e ingredientes frescos y naturales para crear recetas llenas de sabor. </p>
+        
+            <section class="m-4 py-3 d-flex flex-wrap justify-content-around">
+                <div class="col-md-2">
+                    <h5> Cocina Sin TACC 100% </h5>
+                    <p>Platos libres de gluten pensados para tu bienestar diario.</p>
+                </div>
+                <div class="col-md-2">
+                    <h5> Opción Healthy & Fresh </h5>
+                    <p>Bowls, vegetales frescos, jugos naturales y postres livianos.</p>
+                </div>
+                <div class="col-md-2">
+                    <h5> Brunch Vitalia </h5>
+                    <p> Combos saludables, tostones, pastelería sin TACC y cafés especiales. </p>
+                </div>
+                <div class="col-md-2">
+                    <h5> Tienda Natural </h5>
+                    <p>Panes, granolas, mixes y productos artesanales de Casa Vitalia.</p>
+                </div>
+            </section>
+            
+        </section>
+
+        <section id="platos" class="container-fluid p-3">
+            <h2 class="py-4 fw-bolder"> Nuestros Platos Destacados </h2>
+            <section class="py-4 d-flex flex-wrap justify-content-md-around justify-content-between">
+                <div class="card p-4 col-lg-2 col-md-5 mb-5 border border-success">
+                    <h4 class="card-title">Bowl Vitalia</h4>
+                    <img src="imagenes/bowl.webp" alt="bowl" class=" rounded-2 shadow">
+                    <button class="btn btn-success mt-3" data-bs-toggle="modal" data-bs-target="#bowlModal"> Descripción </button>
+                
+                </div>
+                <div class="card p-4 col-lg-2 col-md-5 mb-5 border border-success">
+                    <h4 class="card-title">Pasta Mare Vita</h3>
+                    <img src="imagenes/pasta.webp" class="rounded-2 shadow" alt="pasta">
+                    <button class="btn btn-success mt-3" data-bs-toggle="modal" data-bs-target="#pastaModal"> Descripción </button>
+                </div>
+                <div class="card p-4 col-lg-2 col-md-5 mb-5 border border-success">
+                    <h4 class="card-title">VitaBite Burger</h4>
+                    <img src="imagenes/burga.webp" class="rounded-2 shadow" alt="burga">
+                    <button class="btn btn-success mt-3" data-bs-toggle="modal" data-bs-target="#burgaModal"> Descripción </button>
+                    
+                </div>
+                <div class="card p-4 col-lg-2 col-md-5 mb-5 border border-success">
+                    <h4 class="card-title">Lemon Curd</h3>
+                    <img src="imagenes/lemon.jpeg" class="rounded-2 shadow" alt="limon">
+                    <button class="btn btn-success mt-3" data-bs-toggle="modal" data-bs-target="#lemonModal"> Descripción </button>
+                </div>
+            </section>
+
+        </section>
+
+        <section id="filo" class="text-center container-sm w-75 py-5">
+
+            <h2 class="p-2 text-decoration-underline"> Nuestra Filosofía </h2>
+            <p>Buscamos que nuestros platos te hagan sentir bien, tanto en cuerpo como en espíritu, acompañando tus momentos cotidianos. Trabajamos con productos de calidad, recetas equilibradas y procesos cuidados que destacan lo mejor de cada ingrediente. Creemos en una cocina saludable que no renuncia al sabor, pensada para ofrecer una experiencia fresca y memorable. Queremos que cada plato sea una invitación a cuidarte y disfrutar.</p>
+        </section>
+
+    </main>
+
+    <footer class="text-center py-4 mt-5 my-footer">
+        <p class="text-center pb-3 fst-italic frase"> Casa Vitalia - Cocina sin TACC</p>
+        <div class="d-flex flex-wrap justify-content-sm-around justify-content-center">
+            <div class="col-sm-3 col-6">
+                <h6> 📍 Dirección </h6>
+                <p> Martínez, San Isidro </p>
+            </div>
+            <div class="col-sm-3 col-6">
+                <h6> 🕒 Horarios </h6>
+                <p> De 10 a 19hs, de lunes a sabados</p>
+            </div>
+            <div id="contacto" class="col-sm-3 col-6">
+                <h6> ✉️ Contacto </h6>
+                <a href="mailto:casavitalia@gmail.com" target="_blank"> casavitalia@gmail.com</a>
+            </div>
+            
+        </div>
+        <p class="text-center p-5 fw-bold m-5">© 2025 Casa Vitalia </p>
+    </footer>
+        
+
+    <!-- Modal Bowl -->
+    <div class="modal fade" id="bowlModal" tabindex="-1">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header bg-success text-white">
+                    <h5>Bowl Vitalia</h5>
+                    <!-- <button type="button" class="btn-close" data-bs-dismiss="modal"></button> -->
+                </div>
+                <div class="modal-body text-center">
+                    <p>Espinaca fresca, tomates cherry confitados, pickles de cebolla, garbanzos crocantes, quinoa y aderezo casero.</p>
+
+                </div>
+                <div class="text-center mb-3">
+                    <button type="button" class="btn btn-outline-success btn-right" data-bs-dismiss="modal">Cerrar</button>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- Modal Pasta -->
+
+    <div class="modal fade" id="pastaModal" tabindex="-1">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header bg-success text-white">
+                    <h5>Pasta Mare Vita</h5>
+                </div>
+                <div class="modal-body text-center">
+                    <p>Pasta de arroz y maíz con pesto, almendras tostadas y oliva.</p>
+
+                </div>
+                <div class="text-center mb-3">
+                    <button type="button" class="btn btn-outline-success btn-right" data-bs-dismiss="modal">Cerrar</button>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- Modal Hamburguesa -->
+    <div class="modal fade" id="burgaModal" tabindex="-1">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header bg-success text-white">
+                    <h5>VitaBite Burger</h5>
+                </div>
+                <div class="modal-body text-center">
+                    <p>Hamburguesa casera sin TACC con crema de palta y limón, pickles de cebolla, rodajas de tomate y queso. Acompañada por chips de batatas al horno o ensalada fresca con limón y oliva. También opción VEGGIE.</p>
+
+                </div>
+                <div class="text-center mb-3">
+                    <button type="button" class="btn btn-outline-success btn-right" data-bs-dismiss="modal">Cerrar</button>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- Modal Lemon Curd -->
+    <div class="modal fade" id="lemonModal" tabindex="-1">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header bg-success text-white">
+                    <h5>Lemon Curd</h5>
+                </div>
+                <div class="modal-body text-start">
+                    <p>Cheescake sin TACC, sin azúcar refinada, con crema de limón.</p>
+
+                </div>
+                <div class="text-center mb-3">
+                    <button type="button" class="btn btn-outline-success btn-right" data-bs-dismiss="modal">Cerrar</button>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+</body>
+</html>
